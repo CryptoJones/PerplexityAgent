@@ -12,7 +12,7 @@ keywords = ["mcp", "perplexity", "sonar", "research", "agent", "llm"]
 # (NSA recommendation: choose supported projects, pin dependencies, track vulns.)
 dependencies = [
     "mcp>=2.0.0,<3.0",
-    "httpx>=0.28.1,<0.29.0",
+    "httpx>=0.28.1,<0.30.0",
     "pydantic>=2.13.0,<3.0.0",
     "pydantic-settings>=2.14.2,<3.0.0",
 ]
